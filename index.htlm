@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+
+<html lang="it">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Esperimento </title>
+
+  <style>
+
+    body {
+
+      font-family: Arial, sans-serif;
+
+      background: #111827;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 40px 20px;
+
+    }
+
+    .card {
+
+      max-width: 400px;
+
+      margin: auto;
+
+      padding: 25px;
+
+      background: #1f2937;
+
+      border-radius: 15px;
+
+    }
+
+    a {
+
+      color: #60a5fa;
+
+    
